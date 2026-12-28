@@ -1,0 +1,13 @@
+TC,weight_kg,distance_km,member,expected_baht,technique
+TC01,0.5,30,none,50,EP
+TC02,3,120,VIP,127.5,EP
+TC03,3,210,regular,190,EP
+TC04,5.4,50.5,none,ไม่ระบุใน Requirement,BVA
+TC05,7.1,5.4,none,200,EP
+TC06,11.4,32,VIP,297.5,EP
+TC07,22.4,54.2,regular,ไม่รับจัดส่ง,BVA
+TC08,9.2,201,none,300,EP
+TC09,6.2,421,none,300,EP
+TC10,50.1,471,regular,ไม่รับจัดส่ง,EP
+TC11,0.1,5,VIP,42.5,EP
+TC12,49.9,499.9,none,ไม่รับจัดส่ง,BVA
